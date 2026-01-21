@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Riddo | My First Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+
+    header {
+      background: #020617;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+    }
+
+    header p {
+      margin-top: 10px;
+      color: #94a3b8;
+    }
+
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+
+    .card {
+      background: #020617;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #020617;
+      color: #64748b;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Riddo</h1>
+  <p>Learning Web Development from Scratch</p>
+</header>
+
+<section>
+  <div class="card">
+    <h2>About Me</h2>
+    <p>
+      Hi, I am Riddo. This is my very first website hosted on GitHub Pages.
+      I am learning HTML, CSS, and JavaScript step by step.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML (Beginner)</li>
+      <li>CSS (Beginner)</li>
+      <li>JavaScript (Learning)</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Contact</h2>
+    <p>Email: yourmail@example.com</p>
+    <p>Facebook / Instagram: coming soon</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Riddo
+</footer>
+
+</body>
+</html>
